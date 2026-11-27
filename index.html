@@ -122,9 +122,14 @@
       <div class="container">
         <div class="video-layout">
           <div class="video-frame-wrap">
-            <video id="guideVideo" class="video-player" controls preload="metadata" playsinline>
-              <source src="assets/guide-video.mp4" type="video/mp4" />
-              브라우저가 HTML5 비디오 재생을 지원하지 않습니다.
+            <video id="guideVideo" class="video-player" controls preload="metadata" playsinline
+                   crossorigin="anonymous">
+              <source src="assets/대학 AI 활용 윤리 가이드라인_모션그래픽.mp4" type="video/mp4" />
+              <source src="assets/대학 AI 활용 윤리 가이드라인_모션그래픽.mp4" type="video/mp4; codecs=avc1.42E01E,mp4a.40.2" />
+              <p style="text-align:center;padding:2rem;">
+                브라우저가 HTML5 비디오를 지원하지 않습니다.<br>
+                <a href="assets/대학 AI 활용 윤리 가이드라인_모션그래픽.mp4" download>영상 다운로드 ↓</a>
+              </p>
             </video>
           </div>
 
